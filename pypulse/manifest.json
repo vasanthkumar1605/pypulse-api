@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "PyPulse: Scratch to Pro Dashboard",
+  "version": "1.0",
+  "description": "An interactive sidebar curriculum roadmap for learning Python logic.",
+  "permissions": ["tabs"],
+  "action": {
+    "default_popup": "dashboard.html",
+    "default_title": "Open PyPulse Dashboard"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
